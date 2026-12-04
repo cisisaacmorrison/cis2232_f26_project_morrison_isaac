@@ -1,0 +1,30 @@
+type PaniniOrder {
+    orderId: ID
+    orderDate: String
+    sandwichSize: String
+    breadType: String
+    customOrder: Boolean
+    sandwichName: String
+    ingredients: String
+    sauce: String
+    orderTotal: Float
+}
+
+input PaniniOrderInput {
+    sandwichSize: String
+    breadType: String
+    sandwichName: String
+    selectedIngredients: [String]
+    selectedSauces: [String]
+}
+
+type Query {
+    orders: [PaniniOrder]
+    orderById(id: ID!): PaniniOrder
+}
+
+type Mutation {
+    createOrder(input: PaniniOrderInput!): PaniniOrder
+    updateOrder(id: ID!, input: PaniniOrderInput!): PaniniOrder
+    deleteOrder(id: ID!): Boolean
+}
