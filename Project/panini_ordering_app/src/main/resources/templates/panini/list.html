@@ -19,7 +19,24 @@
 
     <h2>Order List</h2>
 
-    <p th:if="${#lists.isEmpty(orders)}">
+    <form th:action="@{/panini-orders}" method="get" class="search-form">
+
+        <input type="text"
+               name="search"
+               placeholder="Search by sandwich name or ingredient..."
+               th:value="${search}">
+
+        <button type="submit">Search</button>
+
+        <a th:href="@{/panini-orders}">Clear</a>
+
+    </form>
+
+    <p th:if="${#lists.isEmpty(orders) and search != null and !search.isEmpty()}">
+        No orders matched your search.
+    </p>
+
+    <p th:if="${#lists.isEmpty(orders) and (search == null or search.isEmpty())}">
         No panini orders have been found.
     </p>
 

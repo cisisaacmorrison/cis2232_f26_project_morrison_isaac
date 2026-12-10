@@ -1,12 +1,18 @@
 package ca.hccis.squash.jpa.entity;
 
 import jakarta.persistence.*;
+import jakarta.validation.constraints.NotBlank;
+
 import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.util.List;
 
-import jakarta.persistence.Transient;
-
+/**
+ * Represents a panini order in the ordering system.
+ *
+ * @author Isaac Morrison
+ * @since 2026-12-09
+ */
 @Entity
 @Table(name = "panini_order")
 public class PaniniOrder {
@@ -19,15 +25,18 @@ public class PaniniOrder {
     @Column(name = "order_date")
     private LocalDate orderDate;
 
+    @NotBlank(message = "Please select a sandwich size.")
     @Column(name = "sandwich_size")
     private String sandwichSize;
 
+    @NotBlank(message = "Please select a bread type.")
     @Column(name = "bread_type")
     private String breadType;
 
     @Column(name = "custom_order")
     private Boolean customOrder;
 
+    @NotBlank(message = "Please select a sandwich.")
     @Column(name = "sandwich_name")
     private String sandwichName;
 
@@ -41,18 +50,26 @@ public class PaniniOrder {
     private BigDecimal orderTotal;
 
     @Transient
-    private java.util.List<String> selectedIngredients;
+    private List<String> selectedIngredients;
 
     @Transient
     private List<String> selectedSauces;
 
-    public java.util.List<String> getSelectedIngredients() {return selectedIngredients;}
+    public List<String> getSelectedIngredients() {
+        return selectedIngredients;
+    }
 
-    public void setSelectedIngredients(java.util.List<String> selectedIngredients) {this.selectedIngredients = selectedIngredients;}
+    public void setSelectedIngredients(List<String> selectedIngredients) {
+        this.selectedIngredients = selectedIngredients;
+    }
 
-    public List<String> getSelectedSauces() {return selectedSauces;}
+    public List<String> getSelectedSauces() {
+        return selectedSauces;
+    }
 
-    public void setSelectedSauces(List<String> selectedSauces) {this.selectedSauces = selectedSauces;}
+    public void setSelectedSauces(List<String> selectedSauces) {
+        this.selectedSauces = selectedSauces;
+    }
 
     public Integer getOrderId() {
         return orderId;
