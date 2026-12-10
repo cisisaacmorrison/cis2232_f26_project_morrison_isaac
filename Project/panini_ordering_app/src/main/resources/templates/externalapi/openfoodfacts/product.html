@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="fragments/head :: head">
+    <title id="pageTitle">Product Details</title>
+</head>
+
+<body>
+
+<nav th:replace="fragments/navHeader :: navbar"></nav>
+
+<div class="off-container">
+
+    <a th:href="@{/ingredients}" class="off-back-button">
+        Back to Ingredient Search
+    </a>
+
+    <!-- Error Message -->
+    <div class="off-error" th:if="${error != null}">
+        <p th:text="${error}"></p>
+    </div>
+
+    <div th:if="${product != null}">
+
+        <!-- Product Heading -->
+        <h1 th:text="${product.productName != null
+            and !product.productName.isBlank()
+            ? product.productName : 'Unnamed Product'}">
+            Product Name
+        </h1>
+
+        <!-- Main Product Information -->
+        <div class="off-details-panel">
+
+            <div class="off-details-image"
+                 th:if="${product.imageUrl != null}">
+                <img th:src="${product.imageUrl}"
+                     th:alt="${product.productName}">
+            </div>
+
+            <div class="off-details-information">
+
+                <h2>Product Information</h2>
+
+                <p>
+                    <strong>Brand:</strong>
+                    <span th:text="${product.brands != null
+                        and !product.brands.isBlank()
+                        ? product.brands : 'Not available'}">
+                        Brand
+                    </span>
+                </p>
+
+                <p>
+                    <strong>Barcode:</strong>
+                    <span th:text="${product.code}">0000000000000</span>
+                </p>
+
+                <p>
+                    <strong>Allergens:</strong>
+                    <span th:text="${product.allergens != null
+                        and !product.allergens.isBlank()
+                        ? product.allergens : 'Not available'}">
+                        Allergens
+                    </span>
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Ingredients -->
+        <div class="off-section">
+
+            <h2>Ingredients</h2>
+
+            <p th:text="${product.ingredients != null
+                and !product.ingredients.isBlank()
+                ? product.ingredients
+                : 'Ingredient information is not available.'}">
+                Ingredient information
+            </p>
+
+        </div>
+
+        <!-- Nutrition -->
+        <div class="off-section">
+
+            <h2>Nutritional Information</h2>
+
+            <p class="off-section-description">
+                Nutritional values are shown per 100 grams when available.
+            </p>
+
+            <div th:if="${product.nutriments != null}">
+
+                <table class="off-nutrition-table">
+
+                    <thead>
+                    <tr>
+                        <th>Nutrient</th>
+                        <th>Amount per 100g</th>
+                    </tr>
+                    </thead>
+
+                    <tbody>
+
+                    <tr>
+                        <td>Calories</td>
+                        <td th:text="${product.nutriments.calories != null
+                            ? product.nutriments.calories + ' kcal'
+                            : 'Not available'}">
+                            Calories
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Protein</td>
+                        <td th:text="${product.nutriments.protein != null
+                            ? product.nutriments.protein + ' g'
+                            : 'Not available'}">
+                            Protein
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Carbohydrates</td>
+                        <td th:text="${product.nutriments.carbohydrates != null
+                            ? product.nutriments.carbohydrates + ' g'
+                            : 'Not available'}">
+                            Carbohydrates
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Fat</td>
+                        <td th:text="${product.nutriments.fat != null
+                            ? product.nutriments.fat + ' g'
+                            : 'Not available'}">
+                            Fat
+                        </td>
+                    </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <div class="off-no-results"
+                 th:if="${product.nutriments == null}">
+                Nutritional information is not available for this product.
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<footer th:replace="fragments/footer :: footer"></footer>
+
+</body>
+</html>
