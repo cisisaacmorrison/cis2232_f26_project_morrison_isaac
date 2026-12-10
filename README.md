@@ -230,7 +230,7 @@ Using the sample data from October 26–29, 2026, the expected results are:
 
 ## Project Status
 
-**Current Sprint:** Sprint 3 of 5
+**Current Sprint:** Sprint 5 of 5
 
 **Project:** Aldo Reny's Gourmet Panini
 
