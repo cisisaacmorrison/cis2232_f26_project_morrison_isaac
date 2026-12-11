@@ -1055,3 +1055,237 @@ OPEN FOOD FACTS
         padding: 9px;
     }
 }
+
+
+/* =========================================
+   HOMEPAGE
+========================================= */
+
+.home-container {
+    width: 90%;
+    max-width: 1250px;
+    margin: 35px auto;
+}
+
+.home-hero {
+    min-height: 390px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 55px 25px;
+    border-radius: 14px;
+    color: #FFFFFF;
+    background: linear-gradient(135deg, #593837, #942911);
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero-tagline {
+    color: #D9C58B;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.home-hero h1 {
+    color: #FFFFFF;
+    font-size: 52px;
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.hero-description {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 680px;
+    margin: 0 auto 28px;
+    color: #F4EDE8;
+}
+
+.home-button {
+    display: inline-block;
+    background: #9D8420;
+    color: #FFFFFF !important;
+    padding: 14px 30px;
+    border-radius: 6px;
+    text-decoration: none !important;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.home-button:hover {
+    background: #90A583;
+    transform: translateY(-2px);
+}
+
+.home-intro {
+    max-width: 800px;
+    margin: 55px auto 35px;
+    text-align: center;
+}
+
+.home-intro h2,
+.home-section-heading h2 {
+    color: #593837;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.home-intro p {
+    color: #444444;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.home-features {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    margin: 35px 0 65px;
+}
+
+.home-feature {
+    background: #FFFFFF;
+    padding: 30px 20px;
+    border-radius: 10px;
+    text-align: center;
+    border-top: 5px solid #9AB9AF;
+    box-shadow: 0 3px 14px rgba(0, 0, 0, 0.08);
+}
+
+.feature-icon {
+    display: block;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.home-feature h3 {
+    color: #593837;
+    font-size: 20px;
+}
+
+.home-feature p {
+    color: #555555;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.home-menu {
+    background: #F4F1E9;
+    padding: 45px 35px;
+    border-radius: 14px;
+    margin-bottom: 55px;
+}
+
+.home-section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.home-section-heading > p {
+    color: #942911;
+    font-weight: bold;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.home-section-heading span {
+    color: #555555;
+}
+
+.home-menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.home-menu-card {
+    background: #FFFFFF;
+    padding: 28px 20px;
+    border-radius: 9px;
+    text-align: center;
+    border-bottom: 4px solid #9AB9AF;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.home-menu-card h3 {
+    color: #942911;
+    font-size: 21px;
+    margin-top: 0;
+}
+
+.home-menu-card p {
+    color: #555555;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.home-custom-card {
+    border-bottom-color: #9D8420;
+}
+
+.home-cta {
+    background: #90A583;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 45px 20px;
+    border-radius: 12px;
+    margin-bottom: 45px;
+}
+
+.home-cta h2 {
+    color: #FFFFFF;
+    font-size: 29px;
+}
+
+.home-cta p {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.home-button-light {
+    background: #593837;
+}
+
+.home-button-light:hover {
+    background: #942911;
+}
+
+/* Responsive homepage layout */
+
+@media (max-width: 900px) {
+    .home-features {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .home-menu-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .home-container {
+        width: 94%;
+    }
+
+    .home-hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .home-features,
+    .home-menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-menu {
+        padding: 30px 18px;
+    }
+}
