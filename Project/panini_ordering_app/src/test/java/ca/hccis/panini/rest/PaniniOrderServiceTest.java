@@ -1,4 +1,4 @@
-package ca.hccis.squash.rest;
+package ca.hccis.panini.rest;
 
 import ca.hccis.panini.jpa.entity.PaniniOrder;
 import ca.hccis.panini.repositories.PaniniOrderRepository;

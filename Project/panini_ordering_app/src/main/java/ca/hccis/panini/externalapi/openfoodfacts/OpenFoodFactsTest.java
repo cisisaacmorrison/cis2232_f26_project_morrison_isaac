@@ -1,4 +1,4 @@
-package ca.hccis.squash.externalapi.openfoodfacts;
+package ca.hccis.panini.externalapi.openfoodfacts;
 
 public class OpenFoodFactsTest {
 

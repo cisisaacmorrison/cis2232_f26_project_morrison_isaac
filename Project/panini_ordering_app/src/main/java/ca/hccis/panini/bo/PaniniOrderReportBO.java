@@ -1,8 +1,8 @@
-package ca.hccis.squash.bo;
+package ca.hccis.panini.bo;
 
-import ca.hccis.squash.dao.PaniniOrderReportDAO;
-import ca.hccis.squash.jpa.entity.PaniniOrder;
-import ca.hccis.squash.util.CisUtilityFile;
+import ca.hccis.panini.dao.PaniniOrderReportDAO;
+import ca.hccis.panini.jpa.entity.PaniniOrder;
+import ca.hccis.panini.util.CisUtilityFile;
 
 import java.time.LocalDate;
 import java.util.ArrayList;

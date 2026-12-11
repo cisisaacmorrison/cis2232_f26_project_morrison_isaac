@@ -1,4 +1,4 @@
-package ca.hccis.squash.util;
+package ca.hccis.panini.util;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

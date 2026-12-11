@@ -1,8 +1,8 @@
-package ca.hccis.squash.rest;
+package ca.hccis.panini.rest;
 
-import ca.hccis.squash.bo.PaniniOrderBO;
-import ca.hccis.squash.jpa.entity.PaniniOrder;
-import ca.hccis.squash.repositories.PaniniOrderRepository;
+import ca.hccis.panini.bo.PaniniOrderBO;
+import ca.hccis.panini.jpa.entity.PaniniOrder;
+import ca.hccis.panini.repositories.PaniniOrderRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

@@ -1,10 +1,10 @@
-package ca.hccis.squash.controllers;
+package ca.hccis.panini.controllers;
 
 import jakarta.validation.Valid;
 import org.springframework.validation.BindingResult;
-import ca.hccis.squash.bo.PaniniOrderBO;
-import ca.hccis.squash.jpa.entity.PaniniOrder;
-import ca.hccis.squash.repositories.PaniniOrderRepository;
+import ca.hccis.panini.bo.PaniniOrderBO;
+import ca.hccis.panini.jpa.entity.PaniniOrder;
+import ca.hccis.panini.repositories.PaniniOrderRepository;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;

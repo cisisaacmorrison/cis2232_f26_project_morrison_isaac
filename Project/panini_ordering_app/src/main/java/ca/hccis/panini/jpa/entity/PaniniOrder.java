@@ -1,4 +1,4 @@
-package ca.hccis.squash.jpa.entity;
+package ca.hccis.panini.jpa.entity;
 
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotBlank;

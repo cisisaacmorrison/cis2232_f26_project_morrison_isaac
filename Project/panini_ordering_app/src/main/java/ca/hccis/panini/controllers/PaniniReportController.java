@@ -1,7 +1,7 @@
-package ca.hccis.squash.controllers;
+package ca.hccis.panini.controllers;
 
-import ca.hccis.squash.bo.PaniniOrderReportBO;
-import ca.hccis.squash.jpa.entity.PaniniOrder;
+import ca.hccis.panini.bo.PaniniOrderReportBO;
+import ca.hccis.panini.jpa.entity.PaniniOrder;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;

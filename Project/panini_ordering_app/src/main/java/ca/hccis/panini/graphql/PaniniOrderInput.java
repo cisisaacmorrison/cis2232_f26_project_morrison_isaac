@@ -1,6 +1,6 @@
-package ca.hccis.squash.graphql;
+package ca.hccis.panini.graphql;
 
-import ca.hccis.squash.jpa.entity.PaniniOrder;
+import ca.hccis.panini.jpa.entity.PaniniOrder;
 import java.util.List;
 
 public class PaniniOrderInput {

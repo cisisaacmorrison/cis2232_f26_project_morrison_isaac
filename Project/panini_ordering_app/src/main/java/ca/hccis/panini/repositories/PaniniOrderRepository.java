@@ -1,6 +1,6 @@
-package ca.hccis.squash.repositories;
+package ca.hccis.panini.repositories;
 
-import ca.hccis.squash.jpa.entity.PaniniOrder;
+import ca.hccis.panini.jpa.entity.PaniniOrder;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;

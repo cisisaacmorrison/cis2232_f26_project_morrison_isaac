@@ -1,6 +1,6 @@
-package ca.hccis.squash.bo;
+package ca.hccis.panini.bo;
 
-import ca.hccis.squash.jpa.entity.PaniniOrder;
+import ca.hccis.panini.jpa.entity.PaniniOrder;
 
 import java.math.BigDecimal;
 import java.math.RoundingMode;

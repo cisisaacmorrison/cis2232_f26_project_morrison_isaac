@@ -16,10 +16,10 @@
     <!-- =================================================================== -->
     <!-- Project Metadata                                                    -->
     <!-- =================================================================== -->
-    <groupId>ca.hccis.squash</groupId>
-    <artifactId>squash_skills</artifactId>
+    <groupId>ca.hccis.panini</groupId>
+    <artifactId>panini_ordering_app</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>squash_skills_w26</name>
+    <name>cis2232_f26_project_morrison_isaac</name>
     <description>Squash Skills Application</description>
     <packaging>jar</packaging>
 
@@ -161,6 +161,7 @@
                 <configuration>
                     <source>21</source>
                     <target>21</target>
+                    <parameters>true</parameters>
                 </configuration>
             </plugin>
         </plugins>

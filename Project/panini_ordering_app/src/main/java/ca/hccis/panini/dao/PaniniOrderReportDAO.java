@@ -1,6 +1,6 @@
-package ca.hccis.squash.dao;
+package ca.hccis.panini.dao;
 
-import ca.hccis.squash.jpa.entity.PaniniOrder;
+import ca.hccis.panini.jpa.entity.PaniniOrder;
 
 import java.sql.*;
 import java.time.LocalDate;

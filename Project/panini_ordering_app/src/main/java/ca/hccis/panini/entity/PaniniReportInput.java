@@ -1,4 +1,4 @@
-package ca.hccis.squash.entity;
+package ca.hccis.panini.entity;
 
 public class PaniniReportInput {
 }

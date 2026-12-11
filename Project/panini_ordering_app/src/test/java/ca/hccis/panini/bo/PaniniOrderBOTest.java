@@ -1,4 +1,4 @@
-package ca.hccis.squash.bo;
+package ca.hccis.panini.bo;
 
 import ca.hccis.panini.bo.PaniniOrderBO;
 import ca.hccis.panini.jpa.entity.PaniniOrder;

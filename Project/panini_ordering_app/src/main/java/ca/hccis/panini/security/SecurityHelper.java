@@ -1,4 +1,4 @@
-package ca.hccis.squash.security;
+package ca.hccis.panini.security;
 
 import org.springframework.stereotype.Component;
 import org.springframework.security.oauth2.jwt.Jwt;

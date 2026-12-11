@@ -1,8 +1,9 @@
-package ca.hccis.squash.graphql;
 
-import ca.hccis.squash.bo.PaniniOrderBO;
-import ca.hccis.squash.jpa.entity.PaniniOrder;
-import ca.hccis.squash.repositories.PaniniOrderRepository;
+package ca.hccis.panini.graphql;
+
+import ca.hccis.panini.bo.PaniniOrderBO;
+import ca.hccis.panini.jpa.entity.PaniniOrder;
+import ca.hccis.panini.repositories.PaniniOrderRepository;
 import org.springframework.graphql.data.method.annotation.Argument;
 import org.springframework.graphql.data.method.annotation.MutationMapping;
 import org.springframework.graphql.data.method.annotation.QueryMapping;
@@ -29,20 +30,23 @@ public class PaniniOrderGraphQLController {
     }
 
     @QueryMapping
-    public PaniniOrder orderById(@Argument Integer id) {
+    public PaniniOrder orderById(@Argument("id") Integer id) {
         Optional<PaniniOrder> opt = repo.findById(id);
         return opt.orElse(null);
     }
 
     @MutationMapping
-    public PaniniOrder createOrder(@Argument PaniniOrderInput input) {
+    public PaniniOrder createOrder(@Argument("input") PaniniOrderInput input) {
         PaniniOrder entity = input.toEntity();
         PaniniOrderBO.prepareOrder(entity);
         return repo.save(entity);
     }
 
     @MutationMapping
-    public PaniniOrder updateOrder(@Argument Integer id, @Argument PaniniOrderInput input) {
+    public PaniniOrder updateOrder(
+            @Argument("id") Integer id,
+            @Argument("input") PaniniOrderInput input) {
+
         if (!repo.existsById(id)) {
             return null;
         }
@@ -54,7 +58,7 @@ public class PaniniOrderGraphQLController {
     }
 
     @MutationMapping
-    public Boolean deleteOrder(@Argument Integer id) {
+    public Boolean deleteOrder(@Argument("id") Integer id) {
         if (!repo.existsById(id)) {
             return false;
         }
