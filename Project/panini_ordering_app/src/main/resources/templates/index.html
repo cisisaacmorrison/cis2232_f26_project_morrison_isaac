@@ -1,16 +1,120 @@
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:th="http://www.thymeleaf.org">
+
 <head th:include="fragments/head :: headerFragment">
-    <title id="pageTitle">Squash Skills Tracker</title>
-    <!--        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>-->
+    <title id="pageTitle">Aldo Reny's Gourmet Panini</title>
 </head>
+
 <body>
+
 <nav th:replace="fragments/navHeader :: navbar"></nav>
 
-<p th:text="#{application.name}" style="font-size: 80px; text-align: center;">Squash Scorer</p>
+<main class="home-container">
+
+    <section class="home-hero">
+        <div class="hero-content">
+            <p class="hero-tagline">FRESH INGREDIENTS. AUTHENTIC FLAVOUR.</p>
+            <h1>Aldo Reny's<br>Gourmet Panini</h1>
+            <p class="hero-description">
+                Discover delicious Italian-inspired sandwiches made
+                with quality ingredients and prepared just the way you like them.
+            </p>
+            <a th:href="@{/panini-orders/add}" class="home-button">
+                Order a Panini
+            </a>
+        </div>
+    </section>
+
+    <section class="home-intro">
+        <h2>Welcome to Aldo Reny's</h2>
+        <p>
+            Great sandwiches start with great ingredients.
+            Whether you prefer a classic combination or something
+            completely your own, there's a panini waiting for you.
+        </p>
+    </section>
+
+    <section class="home-features">
+
+        <div class="home-feature">
+            <span class="feature-icon">🥖</span>
+            <h3>Fresh Bread</h3>
+            <p>Choose between Ciabatta and Focaccia to create your perfect sandwich.</p>
+        </div>
+
+        <div class="home-feature">
+            <span class="feature-icon">🧀</span>
+            <h3>Quality Ingredients</h3>
+            <p>Enjoy a selection of meats, cheeses, vegetables, and delicious sauces.</p>
+        </div>
+
+        <div class="home-feature">
+            <span class="feature-icon">🥪</span>
+            <h3>Something for Everyone</h3>
+            <p>Explore our signature panini selections or create your own custom sandwich.</p>
+        </div>
+
+        <div class="home-feature">
+            <span class="feature-icon">❤️</span>
+            <h3>Made Your Way</h3>
+            <p>Choose your size, ingredients, and extras to make your order your own.</p>
+        </div>
+
+    </section>
+
+    <section class="home-menu">
+        <div class="home-section-heading">
+            <p>OUR SELECTION</p>
+            <h2>Explore Our Panini</h2>
+            <span>Find your next favourite sandwich.</span>
+        </div>
+
+        <div class="home-menu-grid">
+
+            <div class="home-menu-card">
+                <h3>Classic Italian</h3>
+                <p>Italian meats and Provolone cheese.</p>
+            </div>
+
+            <div class="home-menu-card">
+                <h3>Caprese</h3>
+                <p>Fresh tomato, mozzarella, and basil.</p>
+            </div>
+
+            <div class="home-menu-card">
+                <h3>Meatball</h3>
+                <p>A hearty and delicious meatball sandwich.</p>
+            </div>
+
+            <div class="home-menu-card">
+                <h3>Chicken Pesto</h3>
+                <p>Chicken paired with flavourful pesto.</p>
+            </div>
+
+            <div class="home-menu-card">
+                <h3>Vegetariano</h3>
+                <p>A delicious vegetarian option.</p>
+            </div>
+
+            <div class="home-menu-card home-custom-card">
+                <h3>Custom Panini</h3>
+                <p>Build your own sandwich with your favourite ingredients.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="home-cta">
+        <h2>Your Perfect Panini Starts Here</h2>
+        <p>Browse our orders and start creating something delicious.</p>
+        <a th:href="@{/panini-orders}" class="home-button home-button-light">
+            View Panini Orders
+        </a>
+    </section>
+
+</main>
 
 <footer th:replace="fragments/footer :: footer"></footer>
-
 
 </body>
 </html>
