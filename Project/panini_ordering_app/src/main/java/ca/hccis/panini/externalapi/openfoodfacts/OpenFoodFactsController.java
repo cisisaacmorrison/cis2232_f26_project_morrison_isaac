@@ -1,4 +1,4 @@
-package ca.hccis.squash.externalapi.openfoodfacts;
+package ca.hccis.panini.externalapi.openfoodfacts;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;

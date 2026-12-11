@@ -1,7 +1,8 @@
 package ca.hccis.squash.rest;
 
-import ca.hccis.squash.jpa.entity.PaniniOrder;
-import ca.hccis.squash.repositories.PaniniOrderRepository;
+import ca.hccis.panini.jpa.entity.PaniniOrder;
+import ca.hccis.panini.repositories.PaniniOrderRepository;
+import ca.hccis.panini.rest.PaniniOrderService;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.InjectMocks;

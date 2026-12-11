@@ -1,4 +1,4 @@
-package ca.hccis.squash.externalapi.openfoodfacts;
+package ca.hccis.panini.externalapi.openfoodfacts;
 
 import com.google.gson.Gson;
 import org.springframework.stereotype.Service;

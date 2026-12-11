@@ -1,6 +1,7 @@
 package ca.hccis.squash.bo;
 
-import ca.hccis.squash.jpa.entity.PaniniOrder;
+import ca.hccis.panini.bo.PaniniOrderBO;
+import ca.hccis.panini.jpa.entity.PaniniOrder;
 import org.junit.jupiter.api.Test;
 
 import java.math.BigDecimal;
