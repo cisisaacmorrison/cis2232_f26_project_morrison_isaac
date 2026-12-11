@@ -27,7 +27,7 @@ class PaniniOrderBOTest {
     }
 
     @Test
-    void prepareOrder_customPaniniChargesForExtraMeat() {
+    void prepareOrder_customPaniniChargesForExtraIngredients() {
         PaniniOrder order = new PaniniOrder();
         order.setSandwichSize("Lunch");
         order.setBreadType("Focaccia");
